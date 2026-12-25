@@ -1,0 +1,18 @@
+{
+  "schema": "geoly.skills.skill/1",
+  "kind": "skill",
+  "namespace": "agent-kit",
+  "name": "kw",
+  "version": "0.1.0-rc.0",
+  "description": "查询本机已发布的 knowledge-wiki(kw)项目 wiki。回答项目事实类问题时使用:先读索引,按实体读页,答案带事实行的出处,按快照时间判断新旧,有缺口或查无页面时如实提示。只读;通过本机 MCP 工具 kw_index、kw_page、kw_search、kw_fact 访问。",
+  "license": "MIT",
+  "clients": [
+    "claude"
+  ],
+  "capabilities": [
+    "external-tool",
+    "shell"
+  ],
+  "replaces": [],
+  "conflicts": []
+}
